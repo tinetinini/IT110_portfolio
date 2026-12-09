@@ -1,4 +1,4 @@
-# Claire's Digital Journal
+# Tine's Portfolio
 Christine Claire Montero · BSIT – III IJY11 · IT110
 
 A responsive scrapbook-style personal portfolio built with HTML, CSS and JavaScript.
