@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Personal Portfolio | Christine Claire Montero</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <nav aria-label="Main navigation">
+        <a class="brand" href="#home">tine’s<span> portfolio.</span></a>
+        <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+        <div id="links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects & Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button id="theme" aria-label="Switch color theme">Dark mode</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <h1 class="home-entry">Personal Portfolio</h1>
+
+        <div class="id-widget" aria-label="Claire's profile cards">
+          <div class="id-toolbar">
+            <strong>DEAR DIGITAL DIARY</strong>
+            <span>Profile collection</span>
+          </div>
+
+          <div class="id-card" id="profile-card" aria-live="polite">
+            <div class="id-heading">
+              <strong>☆ MY PROFILE</strong>
+              <span>Profile Card</span>
+            </div>
+
+            <div class="id-page" data-id-page>
+              <div class="id-layout">
+                <div class="id-photo" id="portrait">
+                  <img src="assets/profiled.jpeg" alt="Christine Claire Montero">
+                </div>
+
+                <dl>
+                  <dt>Name</dt>
+                  <dd>Christine Claire P. Montero</dd>
+                  <dt>Program &amp; year</dt>
+                  <dd>BSIT - 3rd Year</dd>
+                  <dt>Section</dt>
+                  <dd>IJY11</dd>
+                  <dt>University</dt>
+                  <dd>Caraga State University - Main Campus</dd>
+                  <dt>Mentality</dt>
+                  <dd>Finding myself in the digital realm.</dd>
+                </dl>
+              </div>
+
+              <div class="id-signature">
+                <span>IT STUDENT</span>
+                <em>𑣲⋆ 241-00011</em>
+              </div>
+            </div>
+
+            <div class="id-page id-toolkit" data-id-page hidden>
+              <h3>My little toolkit ✧</h3>
+              <ul class="id-skills">
+                <li><span aria-hidden="true">&lt;/&gt;</span>HTML</li>
+                <li><span aria-hidden="true">#</span>CSS</li>
+                <li><span aria-hidden="true">JS</span>JavaScript</li>
+                <li><span aria-hidden="true">SQL</span>SQL</li>
+                <li><span aria-hidden="true">⑂</span>Git</li>
+              </ul>
+              <p>Learning, creating, and collaborating.</p>
+            </div>
+
+            <div class="id-page id-work" data-id-page hidden>
+              <h3>Pages from my journey</h3>
+              <div class="id-projects">
+                <figure class="id-polaroid">
+                  <img src="assets/portfolio-preview.svg" alt="Illustrative portfolio preview">
+                  <figcaption>
+                    <small>01 / Personal project</small>
+                    <strong>Personal Portfolio</strong>
+                    <span>My own digital journal.</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="id-polaroid">
+                  <img src="assets/resident-preview.svg" alt="Illustrative resident portal preview">
+                  <figcaption>
+                    <small>02 / Team project</small>
+                    <strong>Subdivision Management System</strong>
+                    <span>Academic team project.</span>
+                  </figcaption>
+                </figure>
+              </div>
+              <a class="id-work-link" href="#projects">Explore my work →</a>
+            </div>
+          </div>
+
+          <div class="id-controls">
+            <button type="button" id="id-prev" aria-label="Previous profile card">❮</button>
+            <div class="id-tabs" aria-label="Choose profile card">
+              <button type="button" data-id-select="0" aria-pressed="true">Profile</button>
+              <button type="button" data-id-select="1" aria-pressed="false">Skills</button>
+              <button type="button" data-id-select="2" aria-pressed="false">Work</button>
+            </div>
+            <button type="button" id="id-next" aria-label="Next profile card">❯</button>
+          </div>
+
+          <p class="id-caption">me, a work in progress ♡</p>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="about-layout">
+          <div class="about-content">
+            <p class="eyebrow">01 / ABOUT</p>
+            <h2>A little about me.</h2>
+            <p>
+              Hi! I’m Christine Claire P. Montero, a third-year Bachelor of Science in Information
+              Technology student at Caraga State University. I aspire to apply my knowledge and
+              technical skills to contribute to organizational efficiency and innovation.
+            </p>
+            <p>
+              As a person, I am shy and introverted. As an aspiring IT professional, I am proactive
+              and collaborative. I find it fulfilling to discover how much I come alive when doing
+              something I am passionate about.
+            </p>
+            <p>
+              By immersing myself in the digital realm, I have become more myself. I intend to
+              continue discovering this joy through every project, learning experience, and
+              collaboration.
+            </p>
+
+            <div class="note">
+              <strong>Currently studying</strong>
+              <p>BSIT  •  IT110  •  Caraga State University - Main Campus</p>
+            </div>
+          </div>
+          <aside class="certificate-collection" aria-labelledby="certificate-title">
+            <p class="eyebrow">SOLOLEARN</p>
+            <h3 id="certificate-title">certificates</h3>
+            <div class="certificate-gallery">
+              <figure class="certificate-card">
+                <a href="assets/certificates/certificate1.png" target="_blank" rel="noopener">
+                  <img src="assets/certificates/certificate1.png" alt="Certificate 01" loading="lazy">
+                </a>
+                <figcaption>HTML</figcaption>
+              </figure>
+              <figure class="certificate-card">
+                <a href="assets/certificates/certificate2.jpg" target="_blank" rel="noopener">
+                  <img src="assets/certificates/certificate2.jpg" alt="Certificate 02" loading="lazy">
+                </a>
+                <figcaption>CSS</figcaption>
+              </figure>
+              <figure class="certificate-card">
+                <a href="assets/certificates/certificate3.jpg" target="_blank" rel="noopener">
+                  <img src="assets/certificates/certificate3.jpg" alt="Certificate 03" loading="lazy">
+                </a>
+                <figcaption>JavaScript</figcaption>
+              </figure>
+            </div>
+            <p class="certificate-note">little steps, big dreams.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="projects">
+        <p class="eyebrow">02 / MY WORK</p>
+        <h2>Pages from my journey.</h2>
+
+        <div class="filters" aria-label="Filter projects">
+          <button data-filter="all" aria-pressed="true">All</button>
+          <button data-filter="web" aria-pressed="false">Web</button>
+          <button data-filter="database" aria-pressed="false">Database</button>
+        </div>
+
+        <div class="projects">
+          <article data-category="web">
+            <span class="tag">WEB DEVELOPMENT</span>
+            <h3>Personal Portfolio</h3>
+            <p>
+              A responsive website featuring project filtering, theme switching and mobile
+              navigation.
+            </p>
+            <a href="#home">View this website ↑</a>
+          </article>
+
+          <article data-category="database">
+            <span class="tag">DATABASE / WEB</span>
+            <h3>Subdivision Management System</h3>
+            <p>
+              Academic team project exploring household records, resident requests and
+              announcements.
+            </p>
+            <details>
+              <summary>Project technologies</summary>
+              <p>React, Express, and Supabase.</p>
+            </details>
+          </article>
+        </div>
+
+        <h3>My little toolkit</h3>
+        <ul class="skills">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>SQL</li>
+          <li>Git</li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <div class="contact-layout">
+          <div class="contact-content">
+        <p class="eyebrow">03 / CONTACT</p>
+        <h2>Let's connect.</h2>
+        <p>
+          Leave a little note! Use this form to prepare a message. It opens your email
+          application; this site does not store or send messages itself.
+        </p>
+        <p class="contact-note">
+          I'd love to hear from you! ♡
+        </p>
+
+        <form id="contact-form">
+          <label for="name">Name</label>
+          <input id="name" required maxlength="100" autocomplete="name">
+
+          <label for="email">Email</label>
+          <input id="email" type="email" required autocomplete="email">
+
+          <label for="message">Message</label>
+          <textarea id="message" required rows="5" maxlength="2000"></textarea>
+
+          <button class="cta" type="submit">Prepare my letter</button>
+          <p id="status" role="status"></p>
+        </form>
+          </div>
+          <aside class="contact-scrapbook" aria-label="A note and social links">
+            <div class="contact-letter">
+              <p class="eyebrow">A LITTLE NOTE FROM ME</p>
+              <h3>Dear visitor,</h3>
+              <p>Thank you for taking the time to explore my little corner of the digital world.</p>
+              <p>Let's create something meaningful together.</p>
+              <p class="letter-signature">with love, tine ♡</p>
+            </div>
+            <div class="contact-envelope" aria-hidden="true">
+              <svg viewBox="0 0 160 94"><rect x="1" y="1" width="158" height="92" rx="5" fill="var(--prism)" stroke="var(--line)"/><path d="M2 3 80 58 158 3 M2 92 57 42 M158 92 103 42" fill="none" stroke="var(--accent)" stroke-width="1.2"/><circle cx="80" cy="53" r="15" fill="var(--orchid)"/><text x="80" y="60" text-anchor="middle" font-size="22" fill="var(--ink)">♡</text></svg>
+            </div>
+            <h3 class="social-heading">find me elsewhere</h3>
+            <div class="social-stickers">
+              <a class="social-sticker mail" href="https://tinemontero23@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span>Email</span></a>
+              <a class="social-sticker github" href="https://github.com/tinetinini" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-4c0-1-.3-2-1-2 4-.5 6-2 6-6 0-2-1-3-2-4 .3-1 .3-2 0-3-2 0-3 1-4 1a12 12 0 0 0-4 0C9 4 8 3 6 3c-.3 1-.3 2 0 3-1 1-2 2-2 4 0 4 2 5.5 6 6-1 1-1 2-1 3v3"/></svg><span>GitHub</span></a>
+              <a class="social-sticker linkedin"
+                href="https://www.linkedin.com/in/christine-montero-120930307/"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                <svg viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="2"/>
+                  <path d="M7 10v7m0-10v.1M11 17v-7m0 3c0-4 6-4 6 0v4"/>
+                </svg>
+
+                <span>LinkedIn</span>
+              </a>
+              <a class="social-sticker facebook" href="https://www.facebook.com/tinetinini" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 21v-8h3l.5-4H14V7c0-1 .5-2 2-2h2V2h-3c-4 0-5 2-5 5v2H7v4h3v8"/></svg><span>Facebook</span></a>
+              <a class="social-sticker instagram" href="https://www.instagram.com/ttinetinini/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span>Instagram</span></a>
+            </div>
+            <p class="contact-farewell">until our paths cross again >.< </p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      tine's portfolio · est. december 2026
+    </footer>
+  </body>
+</html>
